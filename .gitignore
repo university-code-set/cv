@@ -1,0 +1,75 @@
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+
+# === Claude Code ===
+.claude/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === Model Weight Files ===
+*.pth
+*.pt
+*.onnx
+*.engine
+*.trt
+*.h5
+*.hdf5
+*.keras
+*.caffemodel
+*.prototxt
+
+# === Dataset Directories ===
+**/pretrained-models/
+**/dataset/
+**/B100/
+**/CUB_200_2011/
+**/skin_dataset/
+**/raccoon_dataset-master/
+
+# === Data Files ===
+*.npy
+*.npz
+*.record
+.tfrecord
+
+# === Office Documents ===
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# === Archive Files ===
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# === Binaries ===
+*.dll
+*.lib
+*.exp
+*.so
+*.dylib
+
+# === YOLO Training Outputs ===
+**/runs/
+
+# === OS ===
+.DS_Store
+Thumbs.db
